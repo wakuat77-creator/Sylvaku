@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Kamu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      max-width: 700px;
+      background: rgba(255,255,255,0.05);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+      animation: fadeIn 2s ease;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    p {
+      line-height: 1.7;
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+    .footer {
+      text-align: center;
+      margin-top: 25px;
+      font-style: italic;
+      opacity: 0.8;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);} 
+      to {opacity: 1; transform: translateY(0);} 
+    }
+    button {
+      display: block;
+      margin: 20px auto;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff6b81;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+    }
+    button:hover {
+      background: #ff4757;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Selamat Ulang Tahun, Sayang</h1>
+
+    <p>Kadang aku diam dan mikir, dari sekian banyak waktu yang sudah kita lewati—lebih dari 3 tahun—kita pernah ada di fase yang sangat dekat, sampai akhirnya sekarang harus terbiasa dengan jarak dan hanya saling sapa lewat layar. Jujur, aku kangen versi kita yang dulu.</p>
+
+    <p>Aku juga sadar, belakangan ini aku bukan jadi orang yang kamu butuhkan. Aku terlalu sibuk dengan dunia aku sendiri sampai tanpa sadar membuat kamu merasa sendirian di dalam hubungan ini. Aku minta maaf… bukan cuma karena jarang ada waktu, tapi karena sudah membuat kamu merasa tidak lagi diprioritaskan.</p>
+
+    <p>Aku tahu rasa kecewa kamu itu nyata. Rasa capek kamu juga bukan hal yang dibuat-buat. Dan mungkin, tanpa aku sadari, aku yang perlahan mendorong hubungan ini ke titik hampir selesai.</p>
+
+    <p>Tapi jujur, dari semua yang terjadi… aku belum siap kehilangan kamu.</p>
+
+    <p>Bukan karena terbiasa, tapi karena kamu memang berarti sejauh itu buat aku. Kamu bukan cuma bagian dari masa lalu aku, tapi masih jadi seseorang yang aku ingin ada di masa depan aku.</p>
+
+    <p>Aku tidak mau sekadar mempertahankan kita dengan kata-kata. Aku ingin belajar memperbaiki, walaupun mungkin pelan. Aku ingin kembali jadi tempat yang kamu rasa nyaman, bukan justru jadi alasan kamu merasa sendiri.</p>
+
+    <p>Di hari ulang tahun kamu ini, aku cuma berharap kamu tetap kuat, tetap sehat, dan tetap jadi diri kamu yang aku kenal—yang selalu tulus, walaupun sering terluka.</p>
+
+    <p>Dan kalau masih ada sedikit ruang buat aku… aku ingin tetap di sana. Bukan sebagai orang yang sama seperti kemarin, tapi sebagai seseorang yang sedang berusaha jadi lebih baik untuk kamu.</p>
+
+    <p><strong>Aku rindu kamu, lebih dari yang bisa aku jelaskan.</strong></p>
+
+    <button onclick="showMessage()">Klik aku</button>
+
+    <p id="hiddenMessage" style="display:none; text-align:center; margin-top:15px;">
+      Aku masih ingin kita ❤️
+    </p>
+
+    <div class="footer">Dari aku, yang masih memilih kamu.</div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById('hiddenMessage').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
